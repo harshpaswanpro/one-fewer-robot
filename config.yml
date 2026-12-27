@@ -1,0 +1,31 @@
+# A plant floor that runs two shifts. Trolleys of parts have to get from stores to the
+# line, and robots do it. Every robot also has to stop and charge, and the charging is
+# where the fleet size is really decided.
+shiftMin: 480         # minutes in a shift
+shifts: 2             # shifts a day
+days: 20              # days in one run
+callsHour: 16         # jobs an hour across the plant, on average
+rushPart: 0.30        # share of the jobs that land in the two busy hours
+speed: 46             # metres a minute, loaded or empty
+pickMin: 2.4          # minutes to hook on and set off
+dropMin: 2.1          # minutes to drop and clear
+legM: 190             # average metres from where a robot waits to the pickup
+haulM: 240            # average metres from pickup to drop
+spread: 0.3           # how much any one trip differs from the average
+battMin: 210          # minutes of driving in a full battery
+idleDrain: 0.18       # how fast the battery goes down standing still, against driving
+chargeRate: 3.1       # minutes of driving put back per minute on the dock
+docks: 3
+lowPct: 0.20          # the level the "charge when low" rule waits for
+topPct: 0.90          # the level a robot leaves the dock at
+idleWait: 4           # minutes idle before the opportunistic rule sends a robot to charge
+topUpMin: 7           # the shortest useful top up
+target: 6             # a job should be picked up within this many minutes
+wantOn: 0.95          # and that should happen this often
+robotRs: 1850000      # rupees for one robot
+fleets: [5, 6, 7, 8, 9, 10, 11, 12]
+plans:
+  low: {name: "Charge only when the battery is low"}
+  shiftEnd: {name: "Charge between shifts"}
+  topUp: {name: "Top up whenever a robot is idle"}
+runs: 12

@@ -1,0 +1,355 @@
+{
+ "rows": [
+  {
+   "on": 0.9920084635416667,
+   "mean": 0.3782895167970289,
+   "p90": 0.0,
+   "worst": 87.34181212598025,
+   "charges": 21.920833333333334,
+   "jobs": 256.0,
+   "plan": "low",
+   "fleet": 11,
+   "name": "Charge only when the battery is low"
+  },
+  {
+   "on": 0.9892740885416668,
+   "mean": 0.5212840089377477,
+   "p90": 0.0,
+   "worst": 61.580323674105415,
+   "charges": 21.508333333333336,
+   "jobs": 256.0,
+   "plan": "shiftEnd",
+   "fleet": 10,
+   "name": "Charge between shifts"
+  },
+  {
+   "on": 0.9714518229166668,
+   "mean": 0.967690534254344,
+   "p90": 1.834242637818419,
+   "worst": 66.52701926079858,
+   "charges": 184.59583333333333,
+   "jobs": 256.0,
+   "plan": "topUp",
+   "fleet": 9,
+   "name": "Top up whenever a robot is idle"
+  }
+ ],
+ "grid": {
+  "low": [
+   {
+    "on": 0.210693359375,
+    "mean": 38.23983981362101,
+    "p90": 93.83379470061878,
+    "worst": 170.13154344317303,
+    "charges": 19.895833333333332,
+    "jobs": 256.0,
+    "plan": "low",
+    "fleet": 5,
+    "name": "Charge only when the battery is low"
+   },
+   {
+    "on": 0.42078450520833327,
+    "mean": 21.001898325337777,
+    "p90": 59.00569410340555,
+    "worst": 144.52610434998186,
+    "charges": 20.38333333333333,
+    "jobs": 256.0,
+    "plan": "low",
+    "fleet": 6,
+    "name": "Charge only when the battery is low"
+   },
+   {
+    "on": 0.6013346354166668,
+    "mean": 11.330522051488652,
+    "p90": 35.391047758876915,
+    "worst": 122.20189259078688,
+    "charges": 20.620833333333334,
+    "jobs": 256.0,
+    "plan": "low",
+    "fleet": 7,
+    "name": "Charge only when the battery is low"
+   },
+   {
+    "on": 0.7344563802083334,
+    "mean": 6.77016243148388,
+    "p90": 19.472274998735966,
+    "worst": 110.85341027511716,
+    "charges": 20.754166666666663,
+    "jobs": 256.0,
+    "plan": "low",
+    "fleet": 8,
+    "name": "Charge only when the battery is low"
+   },
+   {
+    "on": 0.8550455729166666,
+    "mean": 4.160048089344554,
+    "p90": 8.850034220116274,
+    "worst": 109.20848997157849,
+    "charges": 20.750000000000004,
+    "jobs": 256.0,
+    "plan": "low",
+    "fleet": 9,
+    "name": "Charge only when the battery is low"
+   },
+   {
+    "on": 0.9475748697916666,
+    "mean": 2.16392665107148,
+    "p90": 3.0985315652580128,
+    "worst": 106.32171303941429,
+    "charges": 20.9625,
+    "jobs": 256.0,
+    "plan": "low",
+    "fleet": 10,
+    "name": "Charge only when the battery is low"
+   },
+   {
+    "on": 0.9920084635416667,
+    "mean": 0.3782895167970289,
+    "p90": 0.0,
+    "worst": 87.34181212598025,
+    "charges": 21.920833333333334,
+    "jobs": 256.0,
+    "plan": "low",
+    "fleet": 11,
+    "name": "Charge only when the battery is low"
+   },
+   {
+    "on": 0.99814453125,
+    "mean": 0.12119792835352598,
+    "p90": 0.0,
+    "worst": 70.77460273841781,
+    "charges": 22.708333333333332,
+    "jobs": 256.0,
+    "plan": "low",
+    "fleet": 12,
+    "name": "Charge only when the battery is low"
+   }
+  ],
+  "shiftEnd": [
+   {
+    "on": 0.225732421875,
+    "mean": 39.43195545761495,
+    "p90": 100.25744579977088,
+    "worst": 175.47953269780044,
+    "charges": 24.575,
+    "jobs": 256.0,
+    "plan": "shiftEnd",
+    "fleet": 5,
+    "name": "Charge between shifts"
+   },
+   {
+    "on": 0.43374023437500003,
+    "mean": 16.31663250812507,
+    "p90": 44.54435305133037,
+    "worst": 146.15221283879907,
+    "charges": 24.0,
+    "jobs": 256.0,
+    "plan": "shiftEnd",
+    "fleet": 6,
+    "name": "Charge between shifts"
+   },
+   {
+    "on": 0.6378906249999999,
+    "mean": 9.987922615399993,
+    "p90": 31.249492194921576,
+    "worst": 112.07559614866882,
+    "charges": 28.0,
+    "jobs": 256.0,
+    "plan": "shiftEnd",
+    "fleet": 7,
+    "name": "Charge between shifts"
+   },
+   {
+    "on": 0.7939127604166667,
+    "mean": 7.623615722023534,
+    "p90": 24.988506673290985,
+    "worst": 112.90805364251882,
+    "charges": 32.0,
+    "jobs": 256.0,
+    "plan": "shiftEnd",
+    "fleet": 8,
+    "name": "Charge between shifts"
+   },
+   {
+    "on": 0.9107259114583335,
+    "mean": 5.310784880306992,
+    "p90": 4.96472117265279,
+    "worst": 111.01788349260056,
+    "charges": 35.07500000000001,
+    "jobs": 256.0,
+    "plan": "shiftEnd",
+    "fleet": 9,
+    "name": "Charge between shifts"
+   },
+   {
+    "on": 0.9892740885416668,
+    "mean": 0.5212840089377477,
+    "p90": 0.0,
+    "worst": 61.580323674105415,
+    "charges": 21.508333333333336,
+    "jobs": 256.0,
+    "plan": "shiftEnd",
+    "fleet": 10,
+    "name": "Charge between shifts"
+   },
+   {
+    "on": 0.9987630208333332,
+    "mean": 0.08154813155476213,
+    "p90": 0.0,
+    "worst": 12.082541858243834,
+    "charges": 22.004166666666666,
+    "jobs": 256.0,
+    "plan": "shiftEnd",
+    "fleet": 11,
+    "name": "Charge between shifts"
+   },
+   {
+    "on": 0.999755859375,
+    "mean": 0.03483161889533495,
+    "p90": 0.0,
+    "worst": 6.094663829647247,
+    "charges": 24.0,
+    "jobs": 256.0,
+    "plan": "shiftEnd",
+    "fleet": 12,
+    "name": "Charge between shifts"
+   }
+  ],
+  "topUp": [
+   {
+    "on": 0.19568684895833335,
+    "mean": 44.80504965819384,
+    "p90": 97.77815615465904,
+    "worst": 183.53952392584333,
+    "charges": 37.25833333333333,
+    "jobs": 256.0,
+    "plan": "topUp",
+    "fleet": 5,
+    "name": "Top up whenever a robot is idle"
+   },
+   {
+    "on": 0.4797200520833333,
+    "mean": 15.61276592759188,
+    "p90": 43.285695328701046,
+    "worst": 136.58800310634527,
+    "charges": 81.64166666666667,
+    "jobs": 256.0,
+    "plan": "topUp",
+    "fleet": 6,
+    "name": "Top up whenever a robot is idle"
+   },
+   {
+    "on": 0.7486002604166666,
+    "mean": 5.331020692168562,
+    "p90": 14.924972146679174,
+    "worst": 99.13475453203193,
+    "charges": 126.03333333333332,
+    "jobs": 256.0,
+    "plan": "topUp",
+    "fleet": 7,
+    "name": "Top up whenever a robot is idle"
+   },
+   {
+    "on": 0.9067708333333333,
+    "mean": 2.1582769755300544,
+    "p90": 5.685815223048611,
+    "worst": 75.71893046246296,
+    "charges": 159.78333333333336,
+    "jobs": 256.0,
+    "plan": "topUp",
+    "fleet": 8,
+    "name": "Top up whenever a robot is idle"
+   },
+   {
+    "on": 0.9714518229166668,
+    "mean": 0.967690534254344,
+    "p90": 1.834242637818419,
+    "worst": 66.52701926079858,
+    "charges": 184.59583333333333,
+    "jobs": 256.0,
+    "plan": "topUp",
+    "fleet": 9,
+    "name": "Top up whenever a robot is idle"
+   },
+   {
+    "on": 0.990966796875,
+    "mean": 0.42557755159553395,
+    "p90": 0.0,
+    "worst": 65.8502745168422,
+    "charges": 203.225,
+    "jobs": 256.0,
+    "plan": "topUp",
+    "fleet": 10,
+    "name": "Top up whenever a robot is idle"
+   },
+   {
+    "on": 0.9971516927083334,
+    "mean": 0.17110720307783076,
+    "p90": 0.0,
+    "worst": 63.97504915094811,
+    "charges": 216.94583333333333,
+    "jobs": 256.0,
+    "plan": "topUp",
+    "fleet": 11,
+    "name": "Top up whenever a robot is idle"
+   },
+   {
+    "on": 0.9991048177083334,
+    "mean": 0.07360880494095788,
+    "p90": 0.0,
+    "worst": 57.06476249000889,
+    "charges": 226.125,
+    "jobs": 256.0,
+    "plan": "topUp",
+    "fleet": 12,
+    "name": "Top up whenever a robot is idle"
+   }
+  ]
+ },
+ "cfg": {
+  "shiftMin": 480,
+  "shifts": 2,
+  "days": 20,
+  "callsHour": 16,
+  "rushPart": 0.3,
+  "speed": 46,
+  "pickMin": 2.4,
+  "dropMin": 2.1,
+  "legM": 190,
+  "haulM": 240,
+  "spread": 0.3,
+  "battMin": 210,
+  "idleDrain": 0.18,
+  "chargeRate": 3.1,
+  "docks": 3,
+  "lowPct": 0.2,
+  "topPct": 0.9,
+  "idleWait": 4,
+  "topUpMin": 7,
+  "target": 6,
+  "wantOn": 0.95,
+  "robotRs": 1850000,
+  "fleets": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "plans": {
+   "low": {
+    "name": "Charge only when the battery is low"
+   },
+   "shiftEnd": {
+    "name": "Charge between shifts"
+   },
+   "topUp": {
+    "name": "Top up whenever a robot is idle"
+   }
+  },
+  "runs": 12
+ }
+}
